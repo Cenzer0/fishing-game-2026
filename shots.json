@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=dawnlight-1" },
+  { "name": "2-bite.jpg", "query": "?shot=bite&seed=dawnlight-1" },
+  { "name": "3-log-shop.jpg", "query": "?shot=log&seed=dawnlight-1" },
+  { "name": "4-night-eel.jpg", "query": "?shot=dusk&seed=dawnlight-1" }
+]
